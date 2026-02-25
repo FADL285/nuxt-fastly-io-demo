@@ -1,75 +1,23 @@
-# Nuxt Minimal Starter
+# nuxt-fastly-io-demo
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+> Workaround demo for [nuxt/image#2140](https://github.com/nuxt/image/pull/2140) — until the PR is merged and released.
+
+The built-in `fastly` provider in `@nuxt/image` breaks when `src` is an absolute URL. This project demonstrates a drop-in custom provider (`fastly-io`) that fixes the issue.
+
+See [`app/providers/README.md`](./app/providers/README.md) for the full fix details and how to copy it into your own project.
 
 ## Setup
 
-Make sure to install dependencies:
-
 ```bash
-# npm
-npm install
-
-# pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+## Development
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+## When to remove
 
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Once [PR #2140](https://github.com/nuxt/image/pull/2140) is merged and a new version of `@nuxt/image` is released, replace the custom provider with the built-in `fastly` provider.
